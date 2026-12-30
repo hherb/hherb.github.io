@@ -9,9 +9,9 @@
   },
   "kastellan": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-30T08:18:41Z",
-    "summary": "feat(mail): localmail says who sent a message, and a search can ask for received mail only",
-    "url": "https://github.com/hherb/kastellan/pull/1154",
+    "timestamp": "2026-12-30T10:20:38Z",
+    "summary": "feat(mail): offer the planner localmail's filters that leave mail out",
+    "url": "https://github.com/hherb/kastellan/pull/1155",
     "project": "Kastellan",
     "repository": "https://github.com/hherb/kastellan"
   },
