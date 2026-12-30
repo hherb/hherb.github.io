@@ -1,6 +1,7 @@
 ---
 layout: post 
 title: "BMLibrarian Developer Quickstart & Plugin Developer Manual" 
+description: A guide to setting up BMLibrarian and building plugins.
 date: 2025-11-19 07:49:32 +0000 
 ---
 

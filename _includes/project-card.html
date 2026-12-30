@@ -1,0 +1,25 @@
+{% assign project = include.project %}
+{% assign title = project.title %}
+{% assign description = project.description %}
+{% if include.dashboard and project.page %}
+  {% assign title = project.dashboard_title %}
+  {% assign description = project.dashboard_description %}
+{% endif %}
+<li class="project{% if project.page %} project-featured{% endif %}">
+  <div class="project-top">
+    <span class="project-icon" aria-hidden="true">{{ project.icon | escape }}</span>
+    <h3>{{ title | escape }}</h3>
+  </div>
+  <p class="project-detail">{{ description | escape }}</p>
+  {% if project.update %}
+    <div class="project-update">
+      <time datetime="{{ project.update.date | escape }}">{{ project.update.date | date: '%-d %b %Y' }}</time>
+      <a href="{{ project.update.url | escape }}">{{ project.update.summary | escape }} <span aria-hidden="true">↗</span></a>
+    </div>
+  {% endif %}
+  {% if include.dashboard and project.page %}
+    <a class="project-action" href="{{ project.page | relative_url }}">Explore Cairn projects <span aria-hidden="true">→</span></a>
+  {% else %}
+    <a class="project-action" href="{{ project.repository | escape }}" aria-label="{{ title | escape }} repository">Repository <span aria-hidden="true">↗</span></a>
+  {% endif %}
+</li>

@@ -1,0 +1,74 @@
+homepage:
+  - bmlib
+  - kastellan
+  - cairn-ehr
+
+cairn:
+  - cairn-ehr
+  - evidenceseeker
+  - drugref
+  - synthetic-health-data
+
+entries:
+  bmlib:
+    title: bmlib
+    icon: '{ }'
+    description: Shared Python and Rust tools for working with biomedical literature.
+    repository: https://github.com/hherb/bmlib
+    update:
+      date: '2026-12-28'
+      summary: Release prep for Python 0.15.0 and Rust 0.6.0
+      url: https://github.com/hherb/bmlib/pull/975
+
+  kastellan:
+    title: Kastellan
+    icon: '>_'
+    description: An always-on personal AI agent with sandboxed tools and Cassandra oversight.
+    repository: https://github.com/hherb/kastellan
+    update:
+      date: '2026-12-30'
+      summary: The planner can see up to 20 results from a sift
+      url: https://github.com/hherb/kastellan/pull/1151
+
+  cairn-ehr:
+    title: cairn-ehr
+    icon: '+'
+    description: The core electronic health record, designed to keep clinical work going when connectivity drops.
+    repository: https://github.com/cairn-ehr/cairn-ehr
+    page: /cairn-ehr/
+    dashboard_title: Cairn EHR
+    dashboard_description: An offline-first health record and the open-source tools around it.
+    update:
+      date: '2026-12-29'
+      summary: Clearer feedback when signing a clinical note fails
+      url: https://github.com/cairn-ehr/cairn-ehr/pull/1487
+
+  evidenceseeker:
+    title: evidenceseeker
+    icon: '?'
+    description: An API for finding and evaluating evidence for clinical questions and claims.
+    repository: https://github.com/cairn-ehr/evidenceseeker
+    update:
+      date: '2026-12-23'
+      summary: Added a development roadmap and handover guide
+      url: https://github.com/cairn-ehr/evidenceseeker/pull/9
+
+  drugref:
+    title: drugref
+    icon: Rx
+    description: An API and supporting services for pharmaceutical reference information.
+    repository: https://github.com/cairn-ehr/drugref
+    update:
+      date: '2026-12-25'
+      summary: Drug interaction results now show reviewer signature status
+      url: https://github.com/cairn-ehr/drugref/pull/416
+
+  synthetic-health-data:
+    title: SyntheticHealthData
+    icon: '[ ]'
+    description: Synthetic Australian general-practice records for testing and demonstrating clinical software.
+    repository: https://github.com/cairn-ehr/SyntheticHealthData
+    update:
+      date: '2026-12-28'
+      summary: Added a simulated ANCA vasculitis care history
+      url: https://github.com/cairn-ehr/SyntheticHealthData/pull/158
