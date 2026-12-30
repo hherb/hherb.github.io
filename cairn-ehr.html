@@ -1,0 +1,29 @@
+---
+layout: devlog
+title: Cairn EHR
+nav: cairn
+permalink: /cairn-ehr/
+description: The projects behind Cairn, an offline-first electronic health record designed by clinicians.
+---
+
+<div class="hero cairn-hero">
+  <h1>{{ page.title | escape }}</h1>
+  <p>An offline-first electronic health record designed by clinicians, with tools for evidence retrieval, medicines reference, and clinical software testing.</p>
+  <div class="cairn-links">
+    <a class="text-action" href="https://cairn-ehr.org/">Project website <span aria-hidden="true">↗</span></a>
+    <a class="text-action" href="https://github.com/cairn-ehr">GitHub organisation <span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+
+<section class="section-block" aria-labelledby="cairn-projects">
+  <div class="section-label">
+    <h2 id="cairn-projects">Projects</h2>
+    <span class="project-count">{{ site.data.projects.cairn.size }} public repositories</span>
+  </div>
+  <ul class="project-grid cairn-grid" role="list">
+    {% for project_id in site.data.projects.cairn %}
+      {% assign card = site.data.projects.entries[project_id] %}
+      {% include project-card.html project=card %}
+    {% endfor %}
+  </ul>
+</section>

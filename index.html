@@ -1,0 +1,39 @@
+---
+layout: devlog
+title: Home
+nav: devlog
+caption: I am a medical doctor who, besides my clinical work, builds open-source tools for biomedical research, personal AI, and clinical software.
+---
+
+<div class="hero">
+  <h1>{{ site.author.name | escape }}</h1>
+  <p>{{ page.caption | escape }}</p>
+</div>
+
+<section class="section-block" aria-labelledby="devlog-projects">
+  <div class="section-label"><h2 id="devlog-projects">Project dashboard</h2></div>
+  <ul class="project-grid" role="list">
+    {% for project_id in site.data.projects.homepage %}
+      {% assign card = site.data.projects.entries[project_id] %}
+      {% include project-card.html project=card dashboard=true %}
+    {% endfor %}
+  </ul>
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="section-block notes" aria-labelledby="devlog-notes">
+  <div class="section-label"><h2 id="devlog-notes">From the devlog</h2></div>
+  {% for post in site.posts %}
+    <article class="note-entry">
+      <time class="note-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
+      <div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        {% if site.show_excerpts %}
+          {% assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncatewords: 32 %}
+          {% if summary != empty %}<p>{{ summary | escape }}</p>{% endif %}
+        {% endif %}
+      </div>
+    </article>
+  {% endfor %}
+</section>
+{% endif %}
