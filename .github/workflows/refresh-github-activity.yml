@@ -1,0 +1,52 @@
+name: Refresh GitHub activity
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: refresh-github-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Fetch activity from the public projects
+        run: ruby scripts/refresh_github_activity.rb
+
+      - name: Commit a changed snapshot
+        run: |
+          if [[ -z "$(git status --porcelain -- _data/github_activity.json)" ]]; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- _data/github_activity.json
+          git commit -m 'Refresh project activity'
+          git push origin "HEAD:$GITHUB_REF"
+
+      - name: Request a Pages build if needed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/pages/builds"
+          head=$(git rev-parse HEAD)
+          latest=$(gh api "$endpoint/latest" --jq '[.commit, .status] | @tsv')
+          IFS=$'\t' read -r deployed_commit build_status <<< "$latest"
+          # A push from GITHUB_TOKEN does not trigger branch-based Pages builds.
+          if [[ "$deployed_commit" == "$head" && "$build_status" =~ ^(built|building|queued)$ ]]; then
+            exit 0
+          fi
+          gh api --method POST "$endpoint" --jq .status

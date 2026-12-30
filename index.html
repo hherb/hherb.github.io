@@ -15,7 +15,7 @@ caption: I am a medical doctor who, besides my clinical work, builds open-source
   <ul class="project-grid" role="list">
     {% for project_id in site.data.projects.homepage %}
       {% assign card = site.data.projects.entries[project_id] %}
-      {% include project-card.html project=card dashboard=true %}
+      {% include project-card.html project=card project_id=project_id dashboard=true %}
     {% endfor %}
   </ul>
 </section>
