@@ -201,6 +201,7 @@ The `BaseAgent` class provides:
 
 ### Creating a Custom Agent
 
+{% raw %}
 ```python
 """
 Custom agent for specialized biomedical literature analysis.
@@ -301,6 +302,7 @@ Provide your analysis in JSON format:
 
         return response
 ```
+{% endraw %}
 
 ### Available BaseAgent Methods
 
