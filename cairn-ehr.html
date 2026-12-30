@@ -23,7 +23,7 @@ description: The projects behind Cairn, an offline-first electronic health recor
   <ul class="project-grid cairn-grid" role="list">
     {% for project_id in site.data.projects.cairn %}
       {% assign card = site.data.projects.entries[project_id] %}
-      {% include project-card.html project=card %}
+      {% include project-card.html project=card project_id=project_id %}
     {% endfor %}
   </ul>
 </section>

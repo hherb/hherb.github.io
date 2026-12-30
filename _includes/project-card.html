@@ -1,20 +1,36 @@
 {% assign project = include.project %}
 {% assign title = project.title %}
 {% assign description = project.description %}
+{% assign update = site.data.github_activity[include.project_id] %}
 {% if include.dashboard and project.page %}
   {% assign title = project.dashboard_title %}
   {% assign description = project.dashboard_description %}
+  {% for cairn_id in site.data.projects.cairn %}
+    {% assign candidate = site.data.github_activity[cairn_id] %}
+    {% if candidate %}
+      {% if update == nil or candidate.timestamp > update.timestamp %}
+        {% assign update = candidate %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
 {% endif %}
+{% assign update = update | default: project.update %}
+{% assign update_date = update.timestamp | default: update.date %}
 <li class="project{% if project.page %} project-featured{% endif %}">
   <div class="project-top">
     <span class="project-icon" aria-hidden="true">{{ project.icon | escape }}</span>
     <h3>{{ title | escape }}</h3>
   </div>
   <p class="project-detail">{{ description | escape }}</p>
-  {% if project.update %}
+  {% if update %}
     <div class="project-update">
-      <time datetime="{{ project.update.date | escape }}">{{ project.update.date | date: '%-d %b %Y' }}</time>
-      <a href="{{ project.update.url | escape }}">{{ project.update.summary | escape }} <span aria-hidden="true">↗</span></a>
+      <div class="project-update-meta">
+        {% if update.kind %}
+          <span>{{ update.kind | escape }}{% if include.dashboard and project.page %} · {{ update.project | escape }}{% endif %}</span>
+        {% endif %}
+        <time datetime="{{ update_date | escape }}">{{ update_date | date: '%-d %b %Y' }}</time>
+      </div>
+      <a href="{{ update.url | escape }}">{{ update.summary | truncate: 150 | escape }} <span aria-hidden="true">↗</span></a>
     </div>
   {% endif %}
   {% if include.dashboard and project.page %}

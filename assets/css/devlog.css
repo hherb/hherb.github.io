@@ -187,7 +187,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .project .project-detail { flex: 1; margin-bottom: 16px; }
 .project-update { padding-top: 10px; border-top: 1px solid var(--line); }
 
-.project-update time,
+.project-update-meta,
 .note-date,
 .project-count {
   display: block;
@@ -197,7 +197,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   letter-spacing: .035em;
 }
 
-.project-update a { display: inline-block; margin-top: 4px; font-size: 13px; line-height: 1.4; }
+.project-update-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; }
+.project-update a { display: inline-block; margin-top: 4px; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
 
 .project-action,
 .text-action {
