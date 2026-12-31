@@ -41,9 +41,9 @@
   },
   "synthetic-health-data": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-28T10:59:34Z",
-    "summary": "ANCA-associated vasculitis found in an adult's history (#120, step D2)",
-    "url": "https://github.com/cairn-ehr/SyntheticHealthData/pull/158",
+    "timestamp": "2026-12-31T01:25:45Z",
+    "summary": "Step F1: atrial fibrillation found by the GP during an adult's history (#20)",
+    "url": "https://github.com/cairn-ehr/SyntheticHealthData/pull/164",
     "project": "SyntheticHealthData",
     "repository": "https://github.com/cairn-ehr/SyntheticHealthData"
   }
