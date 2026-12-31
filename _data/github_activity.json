@@ -1,9 +1,9 @@
 {
   "bmlib": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-30T21:59:37Z",
-    "summary": "Limit the appraisal file's reviewer name and the names a refusal shows (#984)",
-    "url": "https://github.com/hherb/bmlib/pull/987",
+    "timestamp": "2026-12-31T01:29:25Z",
+    "summary": "fix(citations): occurrences passed over no longer crowd out a near-verbatim place (#972)",
+    "url": "https://github.com/hherb/bmlib/pull/989",
     "project": "bmlib",
     "repository": "https://github.com/hherb/bmlib"
   },
