@@ -1,9 +1,9 @@
 {
   "bmlib": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-31T01:29:25Z",
-    "summary": "fix(citations): occurrences passed over no longer crowd out a near-verbatim place (#972)",
-    "url": "https://github.com/hherb/bmlib/pull/989",
+    "timestamp": "2026-12-31T06:22:12Z",
+    "summary": "fix(context_processor): a confidence of true or false is no confidence (#985)",
+    "url": "https://github.com/hherb/bmlib/pull/991",
     "project": "bmlib",
     "repository": "https://github.com/hherb/bmlib"
   },
