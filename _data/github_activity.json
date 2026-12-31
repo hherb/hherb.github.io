@@ -9,9 +9,9 @@
   },
   "kastellan": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-30T10:20:38Z",
-    "summary": "feat(mail): offer the planner localmail's filters that leave mail out",
-    "url": "https://github.com/hherb/kastellan/pull/1155",
+    "timestamp": "2026-12-31T00:20:22Z",
+    "summary": "feat(sift): name the next page of the search a sift went over",
+    "url": "https://github.com/hherb/kastellan/pull/1156",
     "project": "Kastellan",
     "repository": "https://github.com/hherb/kastellan"
   },
