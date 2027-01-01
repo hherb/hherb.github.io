@@ -1,9 +1,9 @@
 {
   "bmlib": {
     "kind": "Merged PR",
-    "timestamp": "2027-01-01T11:23:39Z",
-    "summary": "Cost LLM calls at the prices charged now, and say unknown where there is none (#996)",
-    "url": "https://github.com/hherb/bmlib/pull/1001",
+    "timestamp": "2027-01-01T11:50:38Z",
+    "summary": "A DeepSeek model's cut reply is retried at temperature 0, and the title sampler reads more scripts (#731, #944)",
+    "url": "https://github.com/hherb/bmlib/pull/1002",
     "project": "bmlib",
     "repository": "https://github.com/hherb/bmlib"
   },
@@ -17,9 +17,9 @@
   },
   "cairn-ehr": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-29T02:34:29Z",
-    "summary": "fix(#986): a failed Sign is led in Rust by its retry class; an already-discarded draft is said as such",
-    "url": "https://github.com/cairn-ehr/cairn-ehr/pull/1487",
+    "timestamp": "2027-01-01T11:30:29Z",
+    "summary": "Reattribution slice 5c-1: one status light per chart",
+    "url": "https://github.com/cairn-ehr/cairn-ehr/pull/1488",
     "project": "cairn-ehr",
     "repository": "https://github.com/cairn-ehr/cairn-ehr"
   },
