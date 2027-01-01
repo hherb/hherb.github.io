@@ -1,9 +1,9 @@
 {
   "bmlib": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-31T06:22:12Z",
-    "summary": "fix(context_processor): a confidence of true or false is no confidence (#985)",
-    "url": "https://github.com/hherb/bmlib/pull/991",
+    "timestamp": "2027-01-01T00:46:04Z",
+    "summary": "fix(embed): a batch no longer takes 1 MB of memory per token (#990)",
+    "url": "https://github.com/hherb/bmlib/pull/994",
     "project": "bmlib",
     "repository": "https://github.com/hherb/bmlib"
   },
