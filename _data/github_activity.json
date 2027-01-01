@@ -41,9 +41,9 @@
   },
   "synthetic-health-data": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-31T01:25:45Z",
-    "summary": "Step F1: atrial fibrillation found by the GP during an adult's history (#20)",
-    "url": "https://github.com/cairn-ehr/SyntheticHealthData/pull/164",
+    "timestamp": "2027-01-01T09:13:59Z",
+    "summary": "Atrial fibrillation step F2: a hospital finds it (research; approach to choose)",
+    "url": "https://github.com/cairn-ehr/SyntheticHealthData/pull/169",
     "project": "SyntheticHealthData",
     "repository": "https://github.com/cairn-ehr/SyntheticHealthData"
   }
