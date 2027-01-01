@@ -9,9 +9,9 @@
   },
   "kastellan": {
     "kind": "Merged PR",
-    "timestamp": "2026-12-31T21:42:45Z",
-    "summary": "feat(sift): a sift goes through the pages of its search by itself",
-    "url": "https://github.com/hherb/kastellan/pull/1163",
+    "timestamp": "2027-01-01T03:03:19Z",
+    "summary": "feat(notebook): a tick of a done step is kept as a late tick, not refused (#1162)",
+    "url": "https://github.com/hherb/kastellan/pull/1166",
     "project": "Kastellan",
     "repository": "https://github.com/hherb/kastellan"
   },
