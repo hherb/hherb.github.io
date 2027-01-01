@@ -1,9 +1,9 @@
 {
   "bmlib": {
     "kind": "Merged PR",
-    "timestamp": "2027-01-01T00:58:08Z",
-    "summary": "feat(llm): DeepSeek's default is deepseek-flash, with thinking and room for it (#995)",
-    "url": "https://github.com/hherb/bmlib/pull/997",
+    "timestamp": "2027-01-01T11:23:39Z",
+    "summary": "Cost LLM calls at the prices charged now, and say unknown where there is none (#996)",
+    "url": "https://github.com/hherb/bmlib/pull/1001",
     "project": "bmlib",
     "repository": "https://github.com/hherb/bmlib"
   },
