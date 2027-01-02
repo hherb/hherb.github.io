@@ -1,9 +1,9 @@
 {
   "bmlib": {
-    "kind": "Merged PR",
-    "timestamp": "2027-01-01T11:50:38Z",
-    "summary": "A DeepSeek model's cut reply is retried at temperature 0, and the title sampler reads more scripts (#731, #944)",
-    "url": "https://github.com/hherb/bmlib/pull/1002",
+    "kind": "Release",
+    "timestamp": "2027-01-02T00:40:54Z",
+    "summary": "bmlib 0.16.0",
+    "url": "https://github.com/hherb/bmlib/releases/tag/v0.16.0",
     "project": "bmlib",
     "repository": "https://github.com/hherb/bmlib"
   },
